@@ -1,0 +1,30 @@
+#include<stdio.h>
+
+struct student{  // bro here what this proces called is this called deiinig the stcuture and bro what is is student is object i got confused on these term 
+    char name[50];
+    int age;
+    float marks;
+};
+
+int main(){
+    struct student s1;/// bro here what we called this like is here we are crating a varaibe s1
+    
+    //assign values
+    printf("Enter the name:");
+    scanf("%s", s1.name);
+
+    printf("Enter the age");
+    scanf("%d",&s1.age);
+
+    printf("Enter the marks:");
+    scanf("%f",&s1.marks);
+
+    //display values
+
+    printf("\n student details \n");
+    printf("Name:%s\n",s1.name);
+    printf("Age:%d\n",s1.age);
+    printf("Marks:%.2f\n",s1.marks);
+
+    return 0;
+}
